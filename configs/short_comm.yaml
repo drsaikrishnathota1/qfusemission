@@ -1,0 +1,19 @@
+experiment:
+  name: qfusemission_short_comm
+  seed: 42
+  records: 100000
+  n_uavs: 10
+  n_targets: 20
+  candidate_sample_per_scenario: 5000
+
+qubo_weights:
+  alpha_energy: 0.30
+  beta_risk: 0.35
+  gamma_distance: 0.20
+  delta_priority: 0.15
+
+scenarios:
+  - normal
+  - jamming
+  - gps_spoofing
+  - combined_attack

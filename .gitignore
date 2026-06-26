@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated research artifacts
+results/*.csv
+results/*.parquet
+tables/*.csv
+figures/*.png
+figures/*.pdf
+
+# Keep folders
+!results/.gitkeep
+!tables/.gitkeep
+!figures/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
